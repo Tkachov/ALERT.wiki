@@ -1,5 +1,5 @@
 ## SO
-### SO PC assets report
+### SO PC assets report (10.2023)
 
 ```
 Asset IDs are 32-bit instead of 64-bit in MSMR/MM/RCRA.
@@ -40,7 +40,7 @@ The other 171 assets are:
 ```
 
 ## MSMR
-### MSMR PC assets report
+### MSMR PC assets report (09.2022)
 
 ```
 Asset IDs start either with 80..BF (normal assets), or E0000000 (.wems -- audio files).
@@ -82,7 +82,7 @@ The other 3991 assets are:
 ```
 
 ## MM
-### MM PC assets report
+### MM PC assets report (11.2022)
 
 ```
 Asset IDs start either with 80..BF (normal assets), or E0000000 (.wems -- audio files).
@@ -128,7 +128,7 @@ The other 3346 assets are:
 ```
 
 ## RCRA
-### RCRA PC assets report
+### RCRA PC assets report (07.2023)
 
 ```
 Asset IDs start either with 80..BF (normal assets), or E0000000 (.wems -- audio files).
@@ -173,7 +173,7 @@ The other 658 assets are:
 - 44 "animstrm" files that start with '00 00 11 11' bytes (all are in span #5 & archive "d\animstrm", and there is nothing else in those span & archive).
 ```
 
-### Sections comparison
+### Sections comparison (07.2023)
 
 Sections of all assets compared to sections in MSMR and MM:
 ```
