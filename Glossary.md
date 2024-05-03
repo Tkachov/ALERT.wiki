@@ -7,7 +7,7 @@ Contents:
 > * [Hash](#Hash)
 >  
 > [Synonyms](#Synonyms)
-> * [Magic](#assets-tag)
+> * [Magic](#assets-magic)
 > * [Tag](#sections-tag)
 > * [Section](#section)
 > * [Span](#span)
