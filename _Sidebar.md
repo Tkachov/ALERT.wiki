@@ -4,6 +4,7 @@
 
 <div style="margin-left: 10px; background: #CCC;">
 [[Home]]
+&nbsp;&nbsp;&nbsp;&nbsp;[[Knowledge Base]]
 </div>
 
 <div style="padding-left: 10px; background: #C0C;">
