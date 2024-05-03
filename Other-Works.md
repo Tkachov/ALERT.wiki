@@ -12,7 +12,7 @@ Focusing primarily on RCRA, this is a collection of tools to work with its asset
 
 ### [Ripped Apart](https://github.com/chaoticgd/ripped_apart)
 
-Collection of tools for RCRA. Written in C. Includes research for PS5 version.
+Collection of tools for RCRA. Written on C. Includes research for PS5 version.
 
 ### [insomniac-model](https://github.com/sleepyzay/insomniac-model)
 
@@ -32,7 +32,7 @@ Material and texture tools, made for MSMR and updated for MM and RCRA. Written o
 
 ### [InsomniacArchive](https://github.com/team-waldo/InsomniacArchive)
 
-Some C# code for reading MSMR archives and assets.
+Some code for reading MSMR archives and assets. Written on C#.
 
 ### [ig-tools](https://github.com/doesthisusername/ig-tools)
 
