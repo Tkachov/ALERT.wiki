@@ -5,6 +5,7 @@ Contents:
 > * [Asset](#Asset)
 > * [Archive](#Archive)
 > * [Hash](#Hash)
+> * [MSMR, MM, RCRA and others](#MSMR-MM-RCRA-and-others)
 >  
 > [Synonyms](#Synonyms)
 > * [Magic](#assets-magic)
@@ -44,6 +45,17 @@ Implementation of [hash function](https://en.wikipedia.org/wiki/Hash_function), 
 Typically used are custom CRC64 and CRC32. Former is mostly used as asset id (by hashing asset's filename), and latter is usually met as sections tags and other smaller ids.
 
 One of the most important applications of the term for mod makers is to speak of 'hashes.txt' or the like. Such file contains hashes the game uses and assets' filenames that were found matching those values. It helps find the assets by keywords instead of going through thousands of similarly-named hex numbered assets with no understanding what they could be for.
+
+### MSMR, MM, RCRA and others
+
+For the sake of brevity, most games and some other names are abbreviated when referenced. Additionally, IG's internal codenames are used sometimes.
+
+MSMR = Marvel's Spider-Man Remastered;  
+MM = Marvel's Spider-Man: Miles Morales;  
+RCRA = Ratchet & Clank: Rift Apart;  
+SO = Sunset Overdrive;  
+i30 = Marvel's Spider-Man 2;  
+i33 = Marvel's Wolverine.  
 
 ## Synonyms
 
