@@ -1,5 +1,37 @@
 This is a list of some terms used in this repo and wiki.
 
+Contents:
+> [Terms](#Terms)  
+> * [Asset](#Asset)
+> * [Archive](#Archive)
+>  
+> [Synonyms](#Synonyms)
+
+## Terms
+
+### Asset
+
+A piece of data stored in game's archives. It's similar to a usual file, with a small distinction: there could be multiple variants of the same asset. All variants share the same name, and can only be distinguished by span they're stored in.
+
+Different variants could represent localized assets (voices or subtitles for different languages) or just store complementary data (SD and HD versions of the same texture).
+
+### Archive
+
+Game's file that contains assets stacked together. Could be compressed using DSAR format.
+
+Game uses `toc` file to find out which archives to read, and determine which parts of such archives correspond to a specific asset.
+
+<details> 
+<summary>Directories and names</summary>
+<br/>
+In SO, archives are in the <b>assets_archive</b> directory.<br/>
+In MSMR and MM, they are in <b>asset_archive</b>.<br/>
+Since RCRA, directory is called just <b>d</b>.<br/>
+<br/>
+Before RCRA, archives were named like <b>g00s000</b> and <b>a00s000.us</b> (for archives with localized assets), and contained pretty much everything.<br/>
+Since RCRA, archives are named like <b>actor</b>, <b>model</b> or <b>model_enemy</b>, and contain assets of said type.<br/>
+</details>
+
 ## Synonyms
 
 In [[other works|Other Works]], the same entities could be named differently. This section is to help you understand what's equivalent to what.
@@ -37,11 +69,3 @@ Part of the asset, specified in the header by tag, offset from the beginning and
 | span  | group | group        | group/span       | span     |
 
 Number that is associated with every asset. Each asset can be present in multiple spans. There are 256 spans, where every 8 spans form a locale.
-
-## Terms
-
-### Asset
-
-A piece of data stored in game's archives. It's similar to a usual file, with a small distinction: there could be multiple variants of the same asset. All variants share the same name, and can only be distinguished by span they're stored in.
-
-Different variants could represent localized assets (voices or subtitles for different languages) or just store complementary data (SD and HD versions of the same texture).
