@@ -50,7 +50,7 @@ Tool to make .suit mods and install them to MSMR and MM. Written on C#.
 
 ### [Spider-Man PC Modding Tool](https://www.nexusmods.com/marvelsspidermanremastered/mods/51)
 
-Tool to extract and replace MSMR assets. Written on C#.
+Also known as "SMPC tool". Tool to extract and replace MSMR assets. Written on C#.
 
 ### [Script Hook](https://www.nexusmods.com/marvelsspidermanremastered/mods/1288)
 
