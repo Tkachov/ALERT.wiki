@@ -3,7 +3,7 @@
 * * * [[Glossary]]
 
 <div style="margin-left: 10px; background: #CCC;">
-[[Home]]
+[[Home]]  
 &nbsp;&nbsp;&nbsp;&nbsp;[[Knowledge Base]]
 </div>
 
