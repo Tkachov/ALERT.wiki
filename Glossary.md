@@ -6,7 +6,37 @@ In [[other works|Other Works]], the same entities could be named differently. Th
 
 Due to 2023 Insomniac leak, it could be possible to find the "official" names, used in their own code. But, because of historical reasons and simply of habit, some could find the old terms preferrable.
 
-`# TODO: a big table here`
+### (Asset's) Magic
+
+| ALERT | rivet          | Ripped Apart | ig-tools  | ID-Daemon's |
+| ----- | -----          | ------------ | --------  | ----------- |
+| magic | schema/type_id | type_hash    | type_hash | type |
+
+Asset's first 4 bytes. Typically those also repeat at position 40, after DAT1 magic.
+
+### (Section's) Tag
+
+| ALERT | rivet      | Ripped Apart | InsomniacArchive | ig-tools  |
+| ----- | -----      | ------------ | ---------------- | --------  |
+| tag   | id/type_id | type_crc     | id               | type_hash |
+
+4 bytes that identify section type, used in assets' headers. They are CRC32 of section name.
+
+### Section
+
+| ALERT   | rivet   | Ripped Apart | InsomniacArchive | ig-tools | ID-Daemon's |
+| -----   | -----   | ------------ | ---------------- | -------- | ----------- |
+| section | section | lump         | section          | section  | segment |
+
+Part of the asset, specified in the header by tag, offset from the beginning and size. Sections using the same tag in different assets share the same structure and are type-specific (model sections only present in .model, etc).
+
+### Span
+
+| ALERT | rivet | Ripped Apart | InsomniacArchive | ig-tools |
+| ----- | ----- | ------------ | ---------------- | -------- |
+| span  | group | group        | group/span       | span     |
+
+Number that is associated with every asset. Each asset can be present in multiple spans. There are 256 spans, where every 8 spans form a locale.
 
 ## Terms
 
