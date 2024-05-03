@@ -4,8 +4,13 @@ Contents:
 > [Terms](#Terms)  
 > * [Asset](#Asset)
 > * [Archive](#Archive)
+> * [Hash](#Hash)
 >  
 > [Synonyms](#Synonyms)
+> * [Magic](#assets-tag)
+> * [Tag](#sections-tag)
+> * [Section](#section)
+> * [Span](#span)
 
 ## Terms
 
@@ -31,6 +36,14 @@ Since RCRA, directory is called just <b>d</b>.<br/>
 Before RCRA, archives were named like <b>g00s000</b> and <b>a00s000.us</b> (for archives with localized assets), and contained pretty much everything.<br/>
 Since RCRA, archives are named like <b>actor</b>, <b>model</b> or <b>model_enemy</b>, and contain assets of said type.<br/>
 </details>
+
+### Hash
+
+Implementation of [hash function](https://en.wikipedia.org/wiki/Hash_function), or the value it returns.
+
+Typically used are custom CRC64 and CRC32. Former is mostly used as asset id (by hashing asset's filename), and latter is usually met as sections tags and other smaller ids.
+
+One of the most important applications of the term for mod makers is to speak of 'hashes.txt' or the like. Such file contains hashes the game uses and assets' filenames that were found matching those values. It helps find the assets by keywords instead of going through thousands of similarly-named hex numbered assets with no understanding what they could be for.
 
 ## Synonyms
 
