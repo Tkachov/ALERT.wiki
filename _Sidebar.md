@@ -1,3 +1,3 @@
-* [Home](Home)
-* * [Knowledge-Base](Knowledge Base)
-* * * [Glossary](Glossary)
+* [[Home]]
+* * [[Knowledge Base]]
+* * * [[Glossary]]
