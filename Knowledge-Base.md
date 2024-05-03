@@ -4,22 +4,22 @@ structure draft:
 ```
 Knowledge Base
 
-- Glossary
-- Other works
+~ Glossary
++ Other works
 
 - Files
-- - toc
-- - dag
+  - toc
+  - dag
 
 - Formats
-- - DAT1
-- - DSAR
+  - DAT1
+  - DSAR
 
 - Assets
-- - Assets Reports
-- - Types
-- - - .actor
-- - - ...
+  + Assets Reports
+  - Types
+    - .actor
+    - ...
 
-- Games
+~ Games
 ```
