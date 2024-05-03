@@ -57,6 +57,8 @@ SO = Sunset Overdrive;
 i30 = Marvel's Spider-Man 2;  
 i33 = Marvel's Wolverine.  
 
+See also: [[Games]]
+
 ## Synonyms
 
 In [[other works|Other Works]], the same entities could be named differently. This section is to help you understand what's equivalent to what.
