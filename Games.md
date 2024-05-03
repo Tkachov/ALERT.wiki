@@ -15,7 +15,7 @@ Here's some information about the games that can be researched using ALERT. Prim
 
 ## Sunset Overdrive
 
-[Assets Report](/Assets-Reports#so-pc-assets-report) | toc-i16
+[Assets Report](Assets-Reports#so-pc-assets-report) | toc-i16
 
 2014 game, released in 2018 on PC. Uses 32-bit hashes and stores duplicates of assets in different archives (presumably for faster access on HDD).
 
