@@ -21,18 +21,18 @@ Here's some information about the games that can be researched using ALERT. Prim
 
 ## Marvel's Spider-Man Remastered
 
-[Assets Report](Assets-Reports#msmr-pc-assets-report) | `toc-i20`
+[Assets Report](Assets-Reports#msmr-pc-assets-report) | `TODO: toc-i20`
 
 2018 game, remastered in 2020 and released in 2022 on PC. Uses 64-bit hashes, has no duplicates of assets in archives.
 
 ## Marvel's Spider-Man: Miles Morales
 
-[Assets Report](Assets-Reports#mm-pc-assets-report) | `toc-i20`
+[Assets Report](Assets-Reports#mm-pc-assets-report) | `TODO: toc-i20`
 
 2020 game, released in 2022 on PC. Almost identical to MSMR, with slight changes in some of the formats.
 
 ## Ratchet & Clank: Rift Apart
 
-[Assets Report](Assets-Reports#rcra-pc-assets-report) | `toc-i29`
+[Assets Report](Assets-Reports#rcra-pc-assets-report) | `TODO: toc-i29`
 
 2021 game, released in 2023 on PC. Still similar to MSMR, but has changes to 'toc' format. Uses GDeflate compression for textures.
