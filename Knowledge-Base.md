@@ -21,16 +21,5 @@ Knowledge Base
 - - - .actor
 - - - ...
 
-- Sections? // just list them all in the corresponding "type" page?
-- - .actor
-- - - ...
-- - ...
-
 - Games
-- - SO
-- - MSMR
-- - MM
-- - RCRA
-- - i30
-- - i33
 ```
