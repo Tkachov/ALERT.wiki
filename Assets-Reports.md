@@ -1,6 +1,4 @@
-<details> 
-<summary><h2>SO</h2></summary>
-
+## SO
 ### SO PC assets report
 
 ```
@@ -40,11 +38,8 @@ The other 171 assets are:
 - 89 .movie files (87 start with "KB2" and 2 start with "BIK");
 - 82 .swf/gfx files.
 ```
-</details>
 
-<details> 
-<summary><h2>MSMR</h2></summary>
-
+## MSMR
 ### MSMR PC assets report
 
 ```
@@ -85,11 +80,8 @@ The other 3991 assets are:
 - 113 .movie files (97 start with "BIK" bytes and other 16 start with "KB2j");
 - 113 .swf files (only 4 start with "SWF", the other 109 start with "GFX", but by the looks of it are .swf too).
 ```
-</details>
 
-<details> 
-<summary><h2>MM</h2></summary>
-
+## MM
 ### MM PC assets report
 
 ```
@@ -134,11 +126,8 @@ The other 3346 assets are:
 - 121 .movie files (111 start with "BIK" bytes and other 10 start with "KB2j");
 - 82 .swf files (only 3 start with "SWF", the other 79 start with "GFX", but by the looks of it are .swf too).
 ```
-</details>
 
-<details> 
-<summary><h2>RCRA</h2></summary>
-
+## RCRA
 ### RCRA PC assets report
 
 ```
@@ -223,4 +212,3 @@ Other notes:
 - AnimClip's 2BB5BC8F might've changed too ([4..50k] -> [16..8k] bytes).
 - AnimSet/Cinematic2's 6C69A660 have changed from 24 -> 36 bytes.
 - there is 1 strange Cinematic2 that doesn't have 26AB8388, 2F161636, D3E83200, which are always present in all other assets of this type.
-</details>
