@@ -31,3 +31,23 @@ Since RCRA, it also contains some of the assets' headers, textures list and thei
 ## Sections
 
 `TODO`
+
+```
+EDE8ADA9 | Spans        | "Archive TOC Header"
+506D7B8A | Asset IDs    | "Archive TOC Asset IDs"
+6D921D7B | Key Assets   | "Archive TOC Key Asset IDs"
+65BCF461 | Size Entries | "Archive TOC Asset Metadata"
+DCD720B5 | Offsets      | -
+398ABFF0 | Archives Map | "Archive TOC File Metadata"
+```
+```
+EDE8ADA9 | Spans        | "Archive TOC Header"
+506D7B8A | Asset IDs    | "Archive TOC Asset IDs"
+65BCF461 | "Archive TOC Asset Metadata"
+398ABFF0 | Archives Map | "Archive TOC File Metadata"
+36A6C8CC | "Archive TOC Texture Asset Ids"
+C9FB9DDA | "Archive TOC Texture Meta"
+62297090 | "Archive TOC Texture Header"
+654BDED9 | "Archive TOC Asset Header Data"
+```
+```
