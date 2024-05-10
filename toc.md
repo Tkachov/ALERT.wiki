@@ -2,7 +2,19 @@
 
 ## Summary
 
-`TODO`
+Lists all archives and assets, storing where to find those assets in those archives. DAT1 format, sometimes zlib-compressed. In modding, is tweaked to include mods archives.
+
+`TODO: dat1 page link`
+
+Has `ArchiveTOC` string in it, and TOC obviously stands for "table of contents", as it lists all of the content.
+
+Magic is `0x77AF12AF` (compressed, SO/MSMR/MM) or `0x34E89035` (not compressed, RCRA/i30/i33).
+
+File defines spans, in which assets are spread. Every asset is defined by its id (unique number that is usually a hash of asset's original name), index of an archive where this asset's at, offset in that archive and size of the asset. Archives are defined by their filename.
+
+Additionally, there could be "key assets" list, and a few less known properties like archive's bucket and chunkmap numbers.
+
+Since RCRA, it also contains some of the assets' headers, textures list and their metadata.
 
 ## i16
 
