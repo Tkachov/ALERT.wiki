@@ -7,9 +7,9 @@ Knowledge Base
 ~ Glossary
 + Other works
 
-- Files
-  - toc
-  - dag
+~ Files
+  ~ toc
+  ~ dag
 
 - Formats
   - DAT1
