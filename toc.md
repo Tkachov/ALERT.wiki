@@ -26,9 +26,41 @@ As for the contents of `toc`, SO has only 114 spans (while later games use 256) 
 
 ## i20
 
-`TODO`
+**Sections**
+
+| Tag        | Name                         | Short description |
+| ---------- | ---------------------------- | ----------------- |
+| `EDE8ADA9` | "Archive TOC Header"         | Array of structs describing spans       |
+| `506D7B8A` | "Archive TOC Asset IDs"      | Array of 64-bit asset ids               |
+| `6D921D7B` | "Archive TOC Key Asset IDs"  | Array of "key" asset ids                |
+| `65BCF461` | "Archive TOC Asset Metadata" | Array of assets' size/count records     |
+| `DCD720B5` | ?                            | Array of assets' archive/offset records |
+| `398ABFF0` | "Archive TOC File Metadata"  | Array of structs describing archives    |
+
+File defines 256 spans. Every 8 of them form a locale, and within those 8 spans with even index (0, 2, 4 and 6) are for DAT1 assets, and odd ones are for raw assets. Languages that correspond to locales depend on the game.
+
+Assets ids are listed by span, and are sorted within the span in ascending order.
+
+List of key assets is of unclear use, and typically is not modified. In MSMR, it contains only .zone files, 12162 of them (which is ~99% of all .zones that are in game).
+
+Archives that are listed last are filenames (up to 64 characters long) with "install bucket" and "chunkmap" numbers. Those are not exactly known, and using 0 as their values seems to work just fine.
+
+Assets' offsets in the archive are given for the uncompressed stream, even if archive itself is DSAR-compressed.
 
 ## i29
+
+**Sections**
+
+| Tag        | Name                            | Short description |
+| ---------- | ------------------------------- | ----------------- |
+| `EDE8ADA9` | "Archive TOC Header"            | Array of structs describing spans             |
+| `506D7B8A` | "Archive TOC Asset IDs"         | Array of 64-bit asset ids                     |
+| `65BCF461` | "Archive TOC Asset Metadata"    | Array of assets' size/archive/offset records  |
+| `398ABFF0` | "Archive TOC File Metadata"     | Array of structs describing archives          |
+| `36A6C8CC` | "Archive TOC Texture Asset Ids" | Array of .texture asset ids                   |
+| `C9FB9DDA` | "Archive TOC Texture Meta"      | Array of .texture metadata                    |
+| `62297090` | "Archive TOC Texture Header"    | One int32 telling how many textures there are |
+| `654BDED9` | "Archive TOC Asset Header Data" | Array of assets' headers                      |
 
 `TODO`
 
