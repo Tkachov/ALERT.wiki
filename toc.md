@@ -18,7 +18,11 @@ Since RCRA, it also contains some of the assets' headers, textures list and thei
 
 ## i16
 
-`TODO`
+In Sunset Overdrive, the format is pretty similar to what we have in MSMR and MM ([i20](#i20)), with a couple of small differences. First, assets' ids are 32-bit. Second, archives' names in the structure are only 16 characters long.
+
+Game comes with 'archive_input.json', 'chunkmap.txt', 'layout.csv' and 'scan.csv' files, which seem to be leftovers that are not used by the game itself. Those were useful to find assets' names and the terms used in those were probably used by developers in their SO scripts. Some of the other works, following their steps, picked up the same terms.
+
+As for the contents of `toc`, SO has only 114 spans (while later games use 256) and contains duplicates of assets. Asset's id is only mentioned once, but sizes section marks how many copies of it exist, and there are this many records in the offsets section. This was supposedly used for faster access on HDDs, because the system could know which archives are currently loaded or even which area of the disk is closer right now, and choose to read the asset from one place or the other. Data in all of such copies is exactly the same.
 
 ## i20
 
@@ -49,5 +53,4 @@ EDE8ADA9 | Spans        | "Archive TOC Header"
 C9FB9DDA | "Archive TOC Texture Meta"
 62297090 | "Archive TOC Texture Header"
 654BDED9 | "Archive TOC Asset Header Data"
-```
 ```
