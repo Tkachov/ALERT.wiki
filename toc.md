@@ -28,14 +28,14 @@ As for the contents of `toc`, SO has only 114 spans (while later games use 256) 
 
 **Sections**
 
-| Tag        | Name                         | Short description |
-| ---------- | ---------------------------- | ----------------- |
-| `EDE8ADA9` | "Archive TOC Header"         | Array of structs describing spans       |
-| `506D7B8A` | "Archive TOC Asset IDs"      | Array of 64-bit asset ids               |
-| `6D921D7B` | "Archive TOC Key Asset IDs"  | Array of "key" asset ids                |
-| `65BCF461` | "Archive TOC Asset Metadata" | Array of assets' size/count records     |
-| `DCD720B5` | ?                            | Array of assets' archive/offset records |
-| `398ABFF0` | "Archive TOC File Metadata"  | Array of structs describing archives    |
+| Tag        | Name                              | Short description |
+| ---------- | --------------------------------- | ----------------- |
+| `EDE8ADA9` | "Archive TOC Header"              | Array of structs describing spans       |
+| `506D7B8A` | "Archive TOC Asset IDs"           | Array of 64-bit asset ids               |
+| `6D921D7B` | "Archive TOC Key Asset IDs"       | Array of "key" asset ids                |
+| `65BCF461` | "Archive TOC Asset Metadata"      | Array of assets' size/count records     |
+| `DCD720B5` | "Archive TOC Asset Dupe Metadata" | Array of assets' archive/offset records |
+| `398ABFF0` | "Archive TOC File Metadata"       | Array of structs describing archives    |
 
 File defines 256 spans. Every 8 of them form a locale, and within those 8 spans with even index (0, 2, 4 and 6) are for DAT1 assets, and odd ones are for raw assets. Languages that correspond to locales depend on the game.
 
