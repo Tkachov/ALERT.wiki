@@ -14,13 +14,26 @@ As this file doesn't have to be edited for mods to work, it typically isn't. Bec
 
 ## Sections
 
-`TODO`
+### <a id="933C0D32" /> `933C0D32` $\color{#33C0D3}{◆}$ Asset Ids
 
-```
-933C0D32 | "Asset Ids"
-D101A6CC | "Asset Names"
-7A0266BC | "Asset Types"
-F958372E | "Dependency Links Heads"
-BC91D1CC | "Dependency Links"
-BFEC699F | "LC Link Heads"
-```
+Array of 64-bit assets' ids.
+
+### <a name="D101A6CC" /> `D101A6CC` $\color{#101A6C}{◆}$ Asset Names
+
+Array of 32-bit offsets to assets' name strings.
+
+### <a id="7A0266BC" /> `7A0266BC` $\color{#A0266B}{◆}$ Asset Types
+
+Array of 1-byte values indicating assets' types. For deducted types, see the code.
+
+### <a id="F958372E" /> `F958372E` $\color{#958372}{◆}$ Dependency Links Heads
+
+Array of 32-bit indexes of items that are heads of dependencies linked lists.
+
+### <a id="BC91D1CC" /> `BC91D1CC` $\color{#C91D1C}{◆}$ Dependency Links
+
+Array of 32-bit indexes of assets (from `933C0D32`, `D101A6CC` and `7A0266BC`).
+
+### <a id="BFEC699F" /> `BFEC699F` $\color{#FEC699}{◆}$ LC Link Heads
+
+Array of 32-bit indexes of items that are heads of dependencies linked lists, similarly to `F958372E`?
