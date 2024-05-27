@@ -7,9 +7,9 @@ Knowledge Base
 ~ Glossary
 + Other works
 
-~ Files
+T Files
   ~ toc
-  ~ dag
+  T dag
 
 - Formats
   - DAT1
@@ -21,5 +21,5 @@ Knowledge Base
     - .actor
     - ...
 
-~ Games
++ Games
 ```
