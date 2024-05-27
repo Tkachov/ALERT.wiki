@@ -49,12 +49,12 @@ Array of 32-bit indexes of items that are heads of dependencies linked lists.
 
 ### <a id="BC91D1CC" /> $\color{#C91D1C}{◆}$ BC91D1CC: Dependency Links
 
-Array of 32-bit indexes of assets (from `933C0D32`, `D101A6CC` and `7A0266BC`).
+Array of 32-bit indexes of assets (from $\color{#33C0D3}{◆}$ [933C0D32](#user-content-933C0D32), $\color{#101A6C}{◆}$ [D101A6CC](#user-content-D101A6CC) and $\color{#A0266B}{◆}$ [7A0266BC](#user-content-7A0266BC)).
 
 <hr/>
 
 ### <a id="BFEC699F" /> $\color{#FEC699}{◆}$ BFEC699F: LC Link Heads
 
-Array of 32-bit indexes of items that are heads of dependencies linked lists, similarly to `F958372E`?
+Array of 32-bit indexes of items that are heads of dependencies linked lists, similarly to $\color{#958372}{◆}$ [F958372E](#user-content-F958372E)?
 
 <hr/>
