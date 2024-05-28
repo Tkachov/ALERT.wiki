@@ -7,13 +7,13 @@ Knowledge Base
 ~ Glossary
 + Other works
 
-T Files
-  T toc
-  T dag
++ Files
+  + toc
+  + dag
 
-- Formats
-  - DAT1
-  - DSAR
++ Formats
+  T DAT1
+  T DSAR
 
 - Assets
   + Assets Reports
