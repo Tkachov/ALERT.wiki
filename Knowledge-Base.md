@@ -8,7 +8,7 @@ Knowledge Base
 + Other works
 
 T Files
-  ~ toc
+  T toc
   T dag
 
 - Formats
