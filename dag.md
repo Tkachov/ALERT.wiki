@@ -2,9 +2,7 @@
 
 ## Summary
 
-Defines dependency graph for assets. DAT1 format, sometimes zlib-compressed. Includes assets' names, thus is useful when making 'hashes.txt'. Assets are not required to be listed here, so it usually stays unchanged in modding.
-
-`TODO: dat1 page link`
+Defines dependency graph for assets. [[DAT1]] format, sometimes zlib-compressed. Includes assets' names, thus is useful when making 'hashes.txt'. Assets are not required to be listed here, so it usually stays unchanged in modding.
 
 Has `DependencyDag` string in it, and Dag obviously stands for "directed acyclic graph".
 
