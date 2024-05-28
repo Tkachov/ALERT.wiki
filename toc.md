@@ -62,7 +62,9 @@ Assets' offsets in the archive are given for the uncompressed stream, even if ar
 | $\color{#229709}{◆}$ [`62297090`](#user-content-62297090) | "Archive TOC Texture Header"    | One int32 telling how many textures there are |
 | $\color{#54BDED}{◆}$ [`654BDED9`](#user-content-654BDED9) | "Archive TOC Asset Header Data" | Array of assets' headers                      | 
 
-`TODO`
+Format is similar to previous games. However, assets no longer duplicate, and there is no "key" assets list anymore. But, there is now a list of textures, with their metadata put directly in this file. Similarly, assets' headers are also here. Archives' struct has also changed slightly, seemingly no longer includes "install bucket" and "chunkmap", and instead has timestamp and version numbers.
+
+Typically, only assets from 0th span (in every 8, aka locale) have headers. Overstrike .stage format allows to specify whether asset's first 36 bytes need to go into toc or not. Adding new textures through .stage is not supported as 72 bytes of texture meta cannot (yet?) be determined by file contents, and there is no way to specify if asset is texture. Some research for it was done in [Ripped Apart](https://github.com/chaoticgd/ripped_apart/blob/main/testtexturemeta.c#L36).
 
 ## Sections
 
