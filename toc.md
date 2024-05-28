@@ -2,9 +2,7 @@
 
 ## Summary
 
-Lists all archives and assets, storing where to find those assets in those archives. DAT1 format, sometimes zlib-compressed. In modding, is tweaked to include mods archives.
-
-`TODO: dat1 page link`
+Lists all archives and assets, storing where to find those assets in those archives. [[DAT1]] format, sometimes zlib-compressed. In modding, is tweaked to include mods archives.
 
 Has `ArchiveTOC` string in it, and TOC obviously stands for "table of contents", as it lists all of the content.
 
@@ -45,7 +43,7 @@ List of key assets is of unclear use, and typically is not modified. In MSMR, it
 
 Archives that are listed last are filenames (up to 64 characters long) with "install bucket" and "chunkmap" numbers. Those are not exactly known, and using 0 as their values seems to work just fine.
 
-Assets' offsets in the archive are given for the uncompressed stream, even if archive itself is DSAR-compressed.
+Assets' offsets in the archive are given for the uncompressed stream, even if archive itself is [[DSAR]]-compressed.
 
 ## i29
 
