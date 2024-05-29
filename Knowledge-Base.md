@@ -12,7 +12,7 @@ Knowledge Base
   + dag
 
 + Formats
-  T DAT1
+  + DAT1
   T DSAR
 
 - Assets
