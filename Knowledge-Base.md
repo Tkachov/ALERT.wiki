@@ -20,7 +20,6 @@ T Assets
   x Types
     - animclip
     - config
-    - localization
     - material
     - materialgraph
     T model
