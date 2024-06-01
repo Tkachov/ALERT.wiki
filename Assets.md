@@ -27,7 +27,7 @@ Additionally, even though all assets with the same extension used to have the sa
 | 12                  | [[.atmosphere]]   | Not researched enough. Determines environment settings, such as lighting and cubemap.
 | 13                  | [[.visualeffect]] | Not researched enough. Particles and other VFX?
 | 14                  | [[.soundbank]]    | Stores Wwise .bnk and some other audio-related data.
-| 15                  | .localization     | Stores text keys and corresponding localized values.
+| 15                  | [[.localization]] | Stores text keys and corresponding localized values.
 | 18                  | [[.zonelightbin]] | Not researched enough.
 | 19                  | [[.levellight]]   | Not researched enough.
 | 20                  | [[.nodegraph]]    | Not researched enough. Used somewhat like visual programming to define missions order?
