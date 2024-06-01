@@ -81,7 +81,7 @@ $\color{#54BDED}{◆}$ [Archive TOC Asset Header Data](#user-content-654BDED9)
 
 ### <a id="EDE8ADA9" /> $\color{#DE8ADA}{◆}$ EDE8ADA9: Archive TOC Header
 
-`i16` `i20` `i29`
+`i16` `i20` `i29` | [`SpansSection`](https://github.com/Tkachov/ALERT/blob/main/dat1lib/types/sections/toc/spans.py)
 
 Array of span structs. Struct contains two 32-bit integers: index of first asset in the span and count of assets in it.
 
@@ -89,7 +89,7 @@ Array of span structs. Struct contains two 32-bit integers: index of first asset
 
 ### <a id="506D7B8A" /> $\color{#06D7B8}{◆}$ 506D7B8A: Archive TOC Asset IDs
 
-`i16` `i20` `i29`
+`i16` `i20` `i29` | [`AssetIdsSection`](https://github.com/Tkachov/ALERT/blob/main/dat1lib/types/sections/toc/asset_ids.py)
 
 Array of assets' ids (32-bit in i16, 64-bit later).
 
@@ -97,7 +97,7 @@ Array of assets' ids (32-bit in i16, 64-bit later).
 
 ### <a id="6D921D7B" /> $\color{#D921D7}{◆}$ 6D921D7B: Archive TOC Key Asset IDs
 
-`i16` `i20`
+`i16` `i20` | [`KeyAssetsSection`](https://github.com/Tkachov/ALERT/blob/main/dat1lib/types/sections/toc/key_assets.py)
 
 Array of "key" assets' ids (32-bit in i16, 64-bit later).
 
@@ -105,9 +105,9 @@ Array of "key" assets' ids (32-bit in i16, 64-bit later).
 
 ### <a id="65BCF461" /> $\color{#5BCF46}{◆}$ 65BCF461: Archive TOC Asset Metadata
 
-`i16` `i20` `i29`
+`i16` `i20` `i29` | [`SizesSection`](https://github.com/Tkachov/ALERT/blob/main/dat1lib/types/sections/toc/sizes.py)
 
-[`SizesSection`](https://github.com/Tkachov/ALERT/blob/main/dat1lib/types/sections/toc/sizes.py). Array of structs, one struct per asset.
+Array of structs, one struct per asset.
 
 Before i29, struct consists of three 32-bit integers: number of duplicates, asset size and index of first duplicate in $\color{#CD720B}{◆}$ [DCD720B5](#user-content-DCD720B5).
 
@@ -117,17 +117,17 @@ Since i29, struct contains four 32-bit integers: asset size, index of archive as
 
 ### <a id="DCD720B5" /> $\color{#CD720B}{◆}$ DCD720B5: Archive TOC Asset Dupe Metadata
 
-`i16` `i20`
+`i16` `i20` | [`OffsetsSection`](https://github.com/Tkachov/ALERT/blob/main/dat1lib/types/sections/toc/offsets.py)
 
-[`OffsetsSection`](https://github.com/Tkachov/ALERT/blob/main/dat1lib/types/sections/toc/offsets.py). Array of structs, one struct per asset duplicate. Struct contains two 32-bit integers: index of archive asset duplicate is in and its offset in that archive.
+Array of structs, one struct per asset duplicate. Struct contains two 32-bit integers: index of archive asset duplicate is in and its offset in that archive.
 
 <hr/> 
 
 ### <a id="398ABFF0" /> $\color{#98ABFF}{◆}$ 398ABFF0: Archive TOC File Metadata
 
-`i16` `i20` `i29`
+`i16` `i20` `i29` | [`ArchivesSection`](https://github.com/Tkachov/ALERT/blob/main/dat1lib/types/sections/toc/archives.py)
 
-[`ArchivesSection`](https://github.com/Tkachov/ALERT/blob/main/dat1lib/types/sections/toc/archives.py). Array of structs describing archives.
+Array of structs describing archives.
 
 Struct is 24 bytes long in i16, 72 bytes in i20 and 66 in i29.
 
@@ -139,7 +139,7 @@ In i29, first 40 bytes are 0-terminated filename string. The rest are unknown nu
 
 ### <a id="36A6C8CC" /> $\color{#6A6C8C}{◆}$ 36A6C8CC: Archive TOC Texture Asset Ids
 
-`i29`
+`i29` | [`TexturesSection`](https://github.com/Tkachov/ALERT/blob/main/dat1lib/types/sections/toc/rcra.py#L35)
 
 Array of texture assets' ids.
 
@@ -163,7 +163,7 @@ One 32-bit integer, number of textures in $\color{#6A6C8C}{◆}$ [36A6C8CC](#use
 
 ### <a id="654BDED9" /> $\color{#54BDED}{◆}$ 654BDED9: Archive TOC Asset Header Data
 
-`i29`
+`i29` | [`AssetHeadersSection`](https://github.com/Tkachov/ALERT/blob/main/dat1lib/types/sections/toc/rcra.py#L10)
 
 Array of assets' headers. Each header is 36 bytes long. Offset to the header, if asset has one, is specified in $\color{#5BCF46}{◆}$ [65BCF461](#user-content-65BCF461).
 
