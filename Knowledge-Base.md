@@ -13,7 +13,7 @@ Knowledge Base
 
 + Formats
   + DAT1
-  T DSAR
+  + DSAR
 
 - Assets
   + Assets Reports
