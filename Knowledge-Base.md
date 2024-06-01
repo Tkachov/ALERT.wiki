@@ -15,10 +15,10 @@ Knowledge Base
   + DAT1
   + DSAR
 
-- Assets
+T Assets
   + Assets Reports
-  - Types
-    - .actor
+  x Types
+    + .actor
     - ...
 
 + Games
