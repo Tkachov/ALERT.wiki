@@ -23,11 +23,15 @@ $\color{#FEC699}{◆}$ [LC Link Heads](#user-content-BFEC699F)
 
 ### <a id="933C0D32" /> $\color{#33C0D3}{◆}$ 933C0D32: Asset Ids
 
+[`x933C0D32_Section`](https://github.com/Tkachov/ALERT/blob/main/dat1lib/types/sections/dag/unknowns.py#L64)
+
 Array of 64-bit assets' ids.
 
 <hr/>
 
 ### <a id="D101A6CC" /> $\color{#101A6C}{◆}$ D101A6CC: Asset Names
+
+[`AssetNamesSection`](https://github.com/Tkachov/ALERT/blob/main/dat1lib/types/sections/dag/unknowns.py#L94)
 
 Array of 32-bit offsets to assets' name strings.
 
@@ -35,11 +39,15 @@ Array of 32-bit offsets to assets' name strings.
 
 ### <a id="7A0266BC" /> $\color{#A0266B}{◆}$ 7A0266BC: Asset Types
 
+[`AssetTypeSection`](https://github.com/Tkachov/ALERT/blob/main/dat1lib/types/sections/dag/unknowns.py#L28)
+
 Array of 1-byte values indicating assets' types. For deducted types, see the code.
 
 <hr/>
 
 ### <a id="F958372E" /> $\color{#958372}{◆}$ F958372E: Dependency Links Heads
+
+[`DependenciesSection`](https://github.com/Tkachov/ALERT/blob/main/dat1lib/types/sections/dag/unknowns.py#L133)
 
 Array of 32-bit indexes of items that are heads of dependencies linked lists.
 
@@ -47,11 +55,15 @@ Array of 32-bit indexes of items that are heads of dependencies linked lists.
 
 ### <a id="BC91D1CC" /> $\color{#C91D1C}{◆}$ BC91D1CC: Dependency Links
 
+[`xBC91D1CC_Section`](https://github.com/Tkachov/ALERT/blob/main/dat1lib/types/sections/dag/unknowns.py#L162)
+
 Array of 32-bit indexes of assets (from $\color{#33C0D3}{◆}$ [933C0D32](#user-content-933C0D32), $\color{#101A6C}{◆}$ [D101A6CC](#user-content-D101A6CC) and $\color{#A0266B}{◆}$ [7A0266BC](#user-content-7A0266BC)).
 
 <hr/>
 
 ### <a id="BFEC699F" /> $\color{#FEC699}{◆}$ BFEC699F: LC Link Heads
+
+[`xBFEC699F_Section`](https://github.com/Tkachov/ALERT/blob/main/dat1lib/types/sections/dag/unknowns.py#L220)
 
 Array of 32-bit indexes of items that are heads of dependencies linked lists, similarly to $\color{#958372}{◆}$ [F958372E](#user-content-F958372E)?
 
