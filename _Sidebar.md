@@ -13,5 +13,7 @@
 <br/>
 &nbsp;&nbsp;&nbsp;&nbsp;[[Assets]]<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Assets Reports]]<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Types<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[.actor]]<br/>
 <br/>
 &nbsp;&nbsp;&nbsp;&nbsp;[[Games]]<br/>
