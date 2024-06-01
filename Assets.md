@@ -23,7 +23,7 @@ Additionally, even though all assets with the same extension used to have the sa
 | 8                   | .animset         | Not researched enough. Stores references to animclips.
 | 9                   | .material        | Not researched enough. Stores reference to material template, shader, texture and scalar parameters' values.
 | 10                  | .materialgraph   | Not researched enough. Stores shader, texture and scalar parameters' values.
-| 11                  | .texture         | Stores DDS-like pixels data, with a custom header (that should be enough to reconstruct DDS header).
+| 11                  | .texture         | Stores [DDS](https://en.wikipedia.org/wiki/DirectDraw_Surface)-like pixels data, with a custom header (that should be enough to reconstruct DDS header).
 | 12                  | .atmosphere      | Not researched enough. Determines environment settings, such as lighting and cubemap.
 | 13                  | .visualeffect    | Not researched enough. Particles and other VFX?
 | 14                  | .soundbank       | Stores Wwise .bnk and some other audio-related data.
