@@ -31,7 +31,7 @@ Additionally, even though all assets with the same extension used to have the sa
 | 18                  | .zonelightbin    | Not researched enough.
 | 19                  | .levellight      | Not researched enough.
 | 20                  | .nodegraph       | Not researched enough. Used somewhat like visual programming to define missions order?
-| 22                  | .wwiselookup     | Not researched enough.
+| 22                  | [[.wwiselookup]] | Not researched enough.
 
 \* — byte value used in dag's $\color{#A0266B}{◆}$ [Asset Types](dag#user-content-7A0266BC) section.
 
