@@ -12,7 +12,7 @@ Additionally, even though all assets with the same extension used to have the sa
 
 | [[dag]]&nbsp;type\* | Extension        | Description               |
 | ------------------- | ---------------- | ------------------------- |
-| 0                   | .level           | Not researched enough. Obviously, describes "level". There's only one level in SO, MSMR, MM and RCRA (despite latter having different planets, and warehouses/buildings separate from open world in MSMR/MM).
+| 0                   | [[.level]]       | Not researched enough. Obviously, describes "level". There's only one level in SO, MSMR, MM and RCRA (despite latter having different planets, and warehouses/buildings separate from open world in MSMR/MM).
 | 1                   | .zone            | Not researched enough. Describes hexagon (?) tiles that worlds consist of. Probably lists actors that should be present in a zone, with some triggers or whatever.
 | 2                   | [[.actor]]       | Not researched enough. Describes game actors, with their components, references to models, etc.
 | 3                   | .conduit         | Not researched enough.
