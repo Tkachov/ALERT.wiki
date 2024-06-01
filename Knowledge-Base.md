@@ -18,8 +18,13 @@ Knowledge Base
 T Assets
   + Assets Reports
   x Types
-    + .actor
-    - ...
+    - animclip
+    - config
+    - localization
+    - material
+    - materialgraph
+    T model
+    + ...
 
 + Games
 ```
