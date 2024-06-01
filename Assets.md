@@ -1,6 +1,8 @@
 WIP
 
 `TODO: write some general info here`
+`TODO: spans, ids, archives`
+`TODO: non-DAT1 assets`
 
 Additionally, even though all assets with the same extension used to have the same asset type (in MSMR, MM, RCRA), it seems that this actually is not asset type, and instead a field that indicates version. (something about CRC32 being of commit messages) (something about assets having different values despite being same extension) `TODO: put in correct place and finish writing this paragraph`
 
@@ -32,5 +34,7 @@ Additionally, even though all assets with the same extension used to have the sa
 | 22                  | .wwiselookup     | Not researched enough.
 
 \* — byte value used in dag's $\color{#A0266B}{◆}$ [Asset Types](dag#user-content-7A0266BC) section.
+
+Pages for types contain information about sections used in assets of that type. Just like in [files](Files), pages start by linking the code that works with them. It works, so it's the most precise documentation there is.
 
 `TODO: links to pages here`
