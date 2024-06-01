@@ -12,7 +12,7 @@ Additionally, even though all assets with the same extension used to have the sa
 | ------------------- | ---------------- | ------------------------- |
 | 0                   | .level           | Not researched enough. Obviously, describes "level". There's only one level in SO, MSMR, MM and RCRA (despite latter having different planets, and warehouses/buildings separate from open world in MSMR/MM).
 | 1                   | .zone            | Not researched enough. Describes hexagon (?) tiles that worlds consist of. Probably lists actors that should be present in a zone, with some triggers or whatever.
-| 2                   | .actor           | Not researched enough. Describes game actors, with their components, references to models, etc.
+| 2                   | [[.actor]]       | Not researched enough. Describes game actors, with their components, references to models, etc.
 | 3                   | .conduit         | Not researched enough.
 | 4                   | .config          | Binary JSON-like structures holding data. There are different types of configs, with different structure they allow. Possibly, original structures are described using [DDL](https://github.com/macton/DDLParser).
 | 5                   | .cinematic2      | Not researched enough. Possibly, describe cut-scenes' camera and actors movement, as well as actors spawns and other actions.
