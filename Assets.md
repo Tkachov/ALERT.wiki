@@ -1,12 +1,30 @@
-WIP
+## Summary
 
-`TODO: write some general info here`
-`TODO: spans, ids, archives`
-`TODO: non-DAT1 assets`
+Assets are pieces of data stored in game's archives. They are similar to normal files, but, unlike them, there could be multiple assets with the same filename. Such variants are stored in different spans, and there could be only one variant of the same asset in each span. Different variants could represent localized assets (voices or subtitles for different languages) or just store complementary data (SD and HD versions of the same texture).
 
-Additionally, even though all assets with the same extension used to have the same asset type (in MSMR, MM, RCRA), it seems that this actually is not asset type, and instead a field that indicates version. (something about CRC32 being of commit messages) (something about assets having different values despite being same extension) `TODO: put in correct place and finish writing this paragraph`
+Despite having a filename, assets are typically referenced by their ID. This ID is a CRC64 of filename, which is why it's also called "asset's hash" sometimes. In ALERT, to reference exact variant of an asset, `/{span}/{ID}` notation is used, with `span` being decimal integer and `ID` being hexadecimal uppercase. For example:
 
-`TODO: link to reports`
+| Filename                                   | CRC64 of filename  | ALERT reference       |
+| ------------------------------------------ | ------------------ | --------------------- |
+| localization/localization_all.localization | `BE55D94F171BF8DE` | `/0/BE55D94F171BF8DE` |
+
+All assets' IDs are listed in [[toc]], and it also stores information on where to find data that corresponds to those assets. Data is stored in archives, which are files next to 'toc', and names of those files are also stored in 'toc'. Some archives could be compressed with [[DSAR]]. In SO, assets could also be duplicated in different archives (probably to increase lookup/access speed). In modding, 'toc' is tweaked so it looks for existing assets in new archives, or to know about new assets, that were not present in game before. Since RCRA, archives are named like "actors" and assets of corresponding type are stored together in such archives.
+
+Most of the assets in game are wrapped into [[DAT1]] format. Assets of different type — such as .model or .texture — have different sections in their DAT1, which store different information according to their type. Magic — first 4 bytes of the asset — helps identify asset's type.
+
+Not all of the assets are wrapped into DAT1. For example, .movie assets are just renamed .bik, [Bink Video](https://en.wikipedia.org/wiki/Bink_Video). And, there is a special type of assets, wems — Wwise audio files. Those don't have a real filename, and thus their asset IDs are not CRC64, but simply wem number in hexadecimal. As number is 32-bit, this means one half of asset ID is 0. However, a few most significant bits of asset IDs are used as flags, so wems' asset IDs end up looking like `E000000000036B29` (meaning the original wem number is 0x36B29 = 224041).
+
+Some statistics for assets in games can be found on [[Assets Reports]] page.
+
+### Magic = version?
+
+Even though all assets with the same extension used to have the same magic (in MSMR, MM, RCRA), it seems that this actually is not asset type, and instead a field that indicates version. For example, magic for .material in RCRA has changed from `7C7BD7D6` to `88730155` in one of the updates, and it was found that both are CRC32 of commit message-like string:
+| CRC32      | Message                    |
+| ---------- | -------------------------- |
+| `7C7BD7D6` | kBuiltMaterialBaseVersion: 134-abezrati: Revamp FX Lighting - V1, kBuiltShaderVersion: 116-rfernandez: Updated calculations in managed buffer raw view handler that are used in RT material hit shaders
+| `88730155` | kBuiltMaterialBaseVersion: 134-abezrati: Revamp FX Lighting - V1, kBuiltShaderVersion: 117-hvonck: Reverted a VFX fix integrated during the VFX overhaul, which breaks VFX dependent on the broken behaviour
+
+This can also explain why some assets have the same magic (such as .animset and .performanceset, or .conduit and .config), and why it might be a bad idea to rely on this magic value as asset type indicator. Instead, we probably should use extension or dag type value.
 
 ## Types
 
