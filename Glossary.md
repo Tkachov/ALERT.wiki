@@ -87,7 +87,7 @@ Asset's first 4 bytes. Typically those also repeat at position 40, after DAT1 ma
 | -----   | -----   | ------------ | ---------------- | -------- | ----------- |
 | section | section | lump         | section          | section  | segment |
 
-Part of the asset, specified in the header by tag, offset from the beginning and size. Sections using the same tag in different assets share the same structure and are type-specific (model sections only present in .model, etc).
+Part of the asset, specified in the header by tag, offset from the beginning and size. Sections that use the same tag in different assets share the same structure and are type-specific (model sections only present in .model, etc).
 
 ### Span
 
