@@ -18,11 +18,6 @@ Knowledge Base
 T Assets
   + Assets Reports
   x Types
-    - animclip
-    - config
-    - material
-    - materialgraph
-    T model
     + ...
 
 + Games
