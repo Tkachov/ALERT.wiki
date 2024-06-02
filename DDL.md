@@ -8,6 +8,8 @@ In a lot of assets' DAT1 sections, we encounter serialized data, somewhat like b
 
 In ALERT and Overstrike, this serialized data is read in a generic way, without using types structures. This way seems to contradict what's described in DDLParser repo, because serialized data met in assets can be missing fields that are described in the dumped structure. Either described is a simplified example, or the way data is serialized has changed since. Because of that, DDL structures might not be really necessary in order to (de)serialize assets' data.
 
+See also: [`SerializedSection`](https://github.com/Tkachov/ALERT/blob/main/dat1lib/types/sections/__init__.py#L72) | Overstrike: [SerializedSection.cs](https://github.com/Tkachov/Overstrike/blob/main/DAT1/Sections/Generic/SerializedSection.cs)
+
 ## Examples
 
 DDL structures example from [DDLParser repo](https://github.com/macton/DDLParser?tab=readme-ov-file#1-ddl-specification):
