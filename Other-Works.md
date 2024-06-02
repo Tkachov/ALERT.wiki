@@ -8,7 +8,7 @@ Repo contains code for Overstrike mod manager and a few other tools that share c
 
 ### [rivet](https://github.com/yretenai/rivet/)
 
-Focusing primarily on RCRA, this is a collection of tools to work with its assets. Written in C++. Includes research on DDL, a .dll hook and some documentation on formats and other stuff.
+Focusing primarily on RCRA, this is a collection of tools to work with its assets. Written in C++ (is being rewritten in C#). Includes research on [[DDL]], a .dll hook and some documentation on formats and other stuff.
 
 ### [Ripped Apart](https://github.com/chaoticgd/ripped_apart)
 
