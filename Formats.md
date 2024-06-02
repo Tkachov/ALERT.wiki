@@ -2,7 +2,7 @@
 
 * **[[DSAR]]** — compression format used in game's archives.
 
-* **DDL** — Insomniac's ["Data Description Language"](https://github.com/macton/DDLParser). Somewhat like binary JSON, used in a lot of DAT1 sections to store data. Technically, we're dealing with serialized data, without using the original descriptions. Some research was done in [rivet](https://github.com/yretenai/rivet/tree/develop/docs/ddl).
+* **[[DDL]]** — Insomniac's ["Data Description Language"](https://github.com/macton/DDLParser). Serialized data, somewhat like binary JSON, met in different DAT1 sections, and could be the result of DDL serialization.
 
 * **DDS** — [DirectDraw Surface](https://en.wikipedia.org/wiki/DirectDraw_Surface). Textures' pixels data is .dds without header. Header might be recollected from game's own .texture header. In RCRA, textures are compressed with [GDeflate](https://github.com/NVIDIA/libdeflate/).
 
