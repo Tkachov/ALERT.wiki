@@ -16,13 +16,13 @@ Additionally, even though all assets with the same extension used to have the sa
 | 1                   | [[.zone]]         | Not researched enough. Describes hexagon (?) tiles that worlds consist of. Probably lists actors that should be present in a zone, with some triggers or whatever.
 | 2                   | [[.actor]]        | Not researched enough. Describes game actors, with their components, references to models, etc.
 | 3                   | [[.conduit]]      | Not researched enough.
-| 4                   | .config           | Binary JSON-like structures holding data. There are different types of configs, with different structure they allow. Possibly, original structures are described using [DDL](https://github.com/macton/DDLParser).
+| 4                   | [[.config]]       | Binary JSON-like structures holding data. There are different types of configs, with different structure they allow. Possibly, original structures are described using [DDL](https://github.com/macton/DDLParser).
 | 5                   | [[.cinematic2]]   | Not researched enough. Possibly, describe cut-scenes' camera and actors movement, as well as actors spawns and other actions.
 | 6                   | [[.model]]        | Stores different model data, such as submeshes, LODs, geometry, skeleton, shapekeys, references to materials, etc.
-| 7                   | .animclip         | Not researched enough. Stores base state, frames deltas, "custom tracks", "triggers", morph data.
+| 7                   | [[.animclip]]     | Not researched enough. Stores base state, frames deltas, "custom tracks", "triggers", morph data.
 | 8                   | [[.animset]]      | Not researched enough. Stores references to animclips.
-| 9                   | .material         | Not researched enough. Stores reference to material template, shader, texture and scalar parameters' values.
-| 10                  | .materialgraph    | Not researched enough. Stores shader, texture and scalar parameters' values.
+| 9                   | [[.material]]     | Not researched enough. Stores reference to material template, shader, texture and scalar parameters' values.
+| 10                  | [.materialgraph](.material) | Not researched enough. Stores shader, texture and scalar parameters' values.
 | 11                  | [[.texture]]      | Stores [DDS](https://en.wikipedia.org/wiki/DirectDraw_Surface)-like pixels data, with a custom header (that should be enough to reconstruct DDS header).
 | 12                  | [[.atmosphere]]   | Not researched enough. Determines environment settings, such as lighting and cubemap.
 | 13                  | [[.visualeffect]] | Not researched enough. Particles and other VFX?
@@ -36,5 +36,3 @@ Additionally, even though all assets with the same extension used to have the sa
 \* — byte value used in dag's $\color{#A0266B}{◆}$ [Asset Types](dag#user-content-7A0266BC) section.
 
 Pages for types contain information about sections used in assets of that type. Just like in [files](Files), pages start by linking the code that works with them. It works, so it's the most precise documentation there is.
-
-`TODO: links to pages here`
