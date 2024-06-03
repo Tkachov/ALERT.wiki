@@ -1,6 +1,6 @@
-[[Home]]<br/><br/>
+[[Home]]<br/>
 <br/>
-[[Assets Browser]]<br/><br/>
+[[Assets Browser]]<br/>
 <br/>
 [[Knowledge Base]]<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;[[Glossary]]<br/>
