@@ -2,6 +2,7 @@
 <br/>
 [[Assets Browser]]<br/>
 [[Scripts]]<br/>
+[[Code Insights]]<br/>
 <br/>
 [[Knowledge Base]]<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;[[Glossary]]<br/>
