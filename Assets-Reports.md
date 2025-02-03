@@ -1,3 +1,10 @@
+Contents:
+> [SO](#SO)  
+> [MSMR](#MSMR)  
+> [MM](#MM)  
+> [RCRA](#RCRA)  
+> [MSM2](#MSM2)  
+
 ## SO
 ### SO PC assets report (10.2023)
 
@@ -212,3 +219,49 @@ Other notes:
 - AnimClip's 2BB5BC8F might've changed too ([4..50k] -> [16..8k] bytes).
 - AnimSet/Cinematic2's 6C69A660 have changed from 24 -> 36 bytes.
 - there is 1 strange Cinematic2 that doesn't have 26AB8388, 2F161636, D3E83200, which are always present in all other assets of this type.
+
+## MSM2
+### MSM2 PC assets report (02.2025)
+
+```
+Asset IDs start either with 80..BF (normal assets), or E0000000 (.wems -- audio files).
+
+There are 436333 unique normal asset IDs in the game.
+
+Most of the assets (420966, aka 96%) are wrapped in DAT1 asset format of 24 types:
+- 80166 AnimClips;
+- 78258 Textures (44168 of which have HD mipmaps);
+- 75074 PerformanceClips;
+- 62847 Zones;
+- 59261 Models;
+- 24956 Materials;
+- 11477 Actors;
+- 8607 VisualEffects;
+- 4544 Configs;
+- 3018 Soundbanks (1390 of which have additional 12 localized versions each, and another one has 7 additional versions);
+- 2965 ZoneLightBins (2916 of which have a larger version);
+- 2141 HibernateZone*;
+- 1994 Conduits;
+- 1927 MaterialGraphs;
+- 1148 Cinematic2s;
+- 773 AnimSets;
+- 524 NodeGraphs;
+- 479 PerformanceSets;
+- 395 UberModels*;
+- 287 Destructibles*;
+- 122 Atmospheres;
+- 1 Level;
+- 1 Localization (with 31 additional versions);
+- 1 WwiseLookup.
+
+* -- new in MSM2.
+
+Each of those DAT1 assets has its header (16, 24, 28 or 56 bytes) stored in 'toc'.
+Each Texture has its meta (72 bytes) stored in 'toc'.
+
+The other 15367 assets are:
+- 9798 UI files (.svg, .html, .js, etc);
+- 4341 "zone impostors";
+- 1031 "animstrm" files (start with '00 00 11 11' bytes);
+- 197 .movie files.
+```
